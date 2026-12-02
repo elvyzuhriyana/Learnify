@@ -1,0 +1,459 @@
+/* Palet Ramah Buta Warna (High-Contrast Navy, Blue & Amber) */
+:root {
+  --navy: #0B2545;
+  --blue: #0077B6;
+  --blue-light: #E0F2FE;
+  --amber: #F59E0B;
+  --amber-soft: #FEF3C7;
+  --bg: #F1F5F9;
+  --surface: #FFFFFF;
+  --text-main: #0F172A;
+  --text-muted: #475569;
+  --border: #CBD5E1;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg);
+  color: var(--text-main);
+  line-height: 1.65;
+}
+
+h1, h2, h3, .brand-name, button {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.mono-badge, .q-num, .card-tag, .case-label, .fb-tag, .badge {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* AppBar Ramping */
+.appbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--navy);
+  color: #FFFFFF;
+  border-bottom: 3px solid var(--amber);
+  box-shadow: 0 4px 12px rgba(11, 37, 69, 0.15);
+}
+
+.appbar-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0.65rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.brand-icon {
+  color: var(--amber);
+}
+
+.appbar-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.appbar-nav a {
+  color: #E2E8F0;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.appbar-nav a:hover {
+  color: var(--amber);
+}
+
+.appbar-nav .nav-cta {
+  background-color: var(--amber);
+  color: var(--navy);
+  padding: 0.35rem 0.9rem;
+  border-radius: 6px;
+  font-weight: 700;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.appbar-nav .nav-cta:hover {
+  background-color: #FBBF24;
+  color: var(--navy);
+  transform: translateY(-2px);
+}
+
+/* Hero Ringkas */
+.hero {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 100%);
+  color: #FFFFFF;
+  padding: 1.9rem 1.5rem;
+}
+
+.hero-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.badge {
+  display: inline-block;
+  background-color: var(--amber);
+  color: var(--navy);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.22rem 0.7rem;
+  border-radius: 4px;
+  margin-bottom: 0.55rem;
+}
+
+.hero h1 {
+  font-size: 1.85rem;
+  margin-bottom: 0.35rem;
+}
+
+.hero p {
+  color: #E0F2FE;
+  font-size: 0.98rem;
+}
+
+/* Kontainer Utama */
+.container {
+  max-width: 1100px;
+  margin: 1.75rem auto;
+  padding: 0 1.5rem;
+}
+
+.card {
+  background: var(--surface);
+  border-radius: 14px;
+  padding: 1.75rem;
+  margin-bottom: 1.5rem;
+  border: 2px solid var(--border);
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+}
+
+.card-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--blue);
+  background-color: var(--blue-light);
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  margin-bottom: 0.5rem;
+}
+
+.tag-amber {
+  color: var(--navy);
+  background-color: var(--amber-soft);
+  border: 1px solid var(--amber);
+}
+
+.card h2 {
+  font-size: 1.4rem;
+  color: var(--navy);
+  margin-bottom: 0.35rem;
+}
+
+.card-intro {
+  color: var(--text-muted);
+  margin-bottom: 1.2rem;
+  font-size: 0.95rem;
+}
+
+/* Grid Ringkasan Materi */
+.facts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.fact-box {
+  background-color: #F8FAFC;
+  border: 1.5px solid var(--border);
+  border-left: 4px solid var(--blue);
+  border-radius: 8px;
+  padding: 1rem 1.15rem;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.fact-box:hover {
+  background-color: var(--blue-light);
+  transform: translateY(-2px);
+}
+
+.fact-box h3 {
+  font-size: 1.02rem;
+  color: var(--navy);
+  margin-bottom: 0.35rem;
+}
+
+.fact-box p {
+  font-size: 0.92rem;
+  color: var(--text-main);
+}
+
+/* Contoh Penerapan Konsep */
+.case-study {
+  background-color: var(--amber-soft);
+  border: 2px solid var(--amber);
+  border-radius: 10px;
+  padding: 1.2rem 1.35rem;
+}
+
+.case-label {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  background-color: var(--navy);
+  color: #FFFFFF;
+  padding: 0.18rem 0.55rem;
+  border-radius: 4px;
+  margin-bottom: 0.45rem;
+}
+
+.case-study h3 {
+  font-size: 1.1rem;
+  color: var(--navy);
+  margin-bottom: 0.35rem;
+}
+
+.case-study p {
+  font-size: 0.94rem;
+}
+
+/* Kuis 1 Kolom Penuh */
+.quiz-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.2rem;
+}
+
+.mono-badge {
+  background-color: var(--navy);
+  color: var(--amber);
+  padding: 0.4rem 0.85rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.quiz-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.question {
+  width: 100%;
+  background-color: #F8FAFC;
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  padding: 1.2rem 1.3rem;
+}
+
+.q-title {
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 0.8rem;
+  font-size: 0.98rem;
+}
+
+.q-num {
+  display: inline-block;
+  background-color: var(--navy);
+  color: #FFFFFF;
+  font-size: 0.75rem;
+  padding: 0.12rem 0.5rem;
+  border-radius: 4px;
+  margin-right: 0.45rem;
+}
+
+.option {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 0.65rem 0.85rem;
+  margin-bottom: 0.5rem;
+  background-color: #FFFFFF;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.93rem;
+  transition: all 0.18s ease;
+}
+
+.option:last-of-type {
+  margin-bottom: 0;
+}
+
+.option:hover {
+  border-color: var(--blue);
+  background-color: var(--blue-light);
+  transform: translateX(4px);
+}
+
+.option:has(input:checked) {
+  background-color: var(--blue-light);
+  border-color: var(--navy);
+  font-weight: 600;
+}
+
+.option input[type="radio"] {
+  margin-top: 0.25rem;
+  accent-color: var(--navy);
+}
+
+/* Status Koreksi & Kotak Pembahasan Per Soal */
+.question.correct-card {
+  border: 2.5px solid var(--blue);
+  background-color: #F0F9FF;
+}
+
+.question.wrong-card {
+  border: 2.5px dashed #B45309;
+  background-color: #FFFBEB;
+}
+
+.feedback-box {
+  margin-top: 0.85rem;
+  padding: 0.85rem 1rem;
+  border-radius: 8px;
+  font-size: 0.91rem;
+  line-height: 1.55;
+  animation: fadeUp 0.25s ease;
+}
+
+.feedback-box.fb-correct {
+  background-color: var(--blue-light);
+  border-left: 4px solid var(--blue);
+  color: var(--navy);
+}
+
+.feedback-box.fb-wrong {
+  background-color: var(--amber-soft);
+  border-left: 4px solid #B45309;
+  color: var(--navy);
+}
+
+.fb-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.12rem 0.45rem;
+  border-radius: 4px;
+  margin-bottom: 0.3rem;
+}
+
+.fb-correct .fb-tag {
+  background-color: var(--blue);
+  color: #FFFFFF;
+}
+
+.fb-wrong .fb-tag {
+  background-color: var(--navy);
+  color: var(--amber);
+}
+
+/* Tombol */
+.btn-group {
+  display: flex;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+  margin-top: 1.4rem;
+}
+
+button {
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-size: 0.96rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: transform 0.18s ease, background-color 0.18s ease;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.btn-primary {
+  background-color: var(--navy);
+  color: #FFFFFF;
+}
+
+.btn-primary:hover {
+  background-color: var(--blue);
+}
+
+.btn-secondary {
+  background-color: #E2E8F0;
+  color: var(--navy);
+}
+
+.btn-secondary:hover {
+  background-color: #CBD5E1;
+}
+
+.result {
+  margin-top: 1.25rem;
+  padding: 1.15rem 1.3rem;
+  border-radius: 10px;
+  font-weight: 600;
+  animation: fadeUp 0.3s ease;
+}
+
+.hidden {
+  display: none;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+footer {
+  text-align: center;
+  padding: 1.75rem 1rem;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  border-top: 1px solid var(--border);
+  margin-top: 2rem;
+}
+
+@media (max-width: 780px) {
+  .facts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 1.45rem;
+  }
+
+  .appbar-nav a:not(.nav-cta) {
+    display: none;
+  }
+}

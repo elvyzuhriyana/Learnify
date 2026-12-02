@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learnify — Platform Belajar yang Modern</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- AppBar Ramping -->
+  <header class="appbar">
+    <div class="appbar-inner">
+      <div class="brand">
+        <span class="brand-icon">◆</span>
+        <span class="brand-name">Learnify</span>
+      </div>
+      <nav class="appbar-nav">
+        <a href="#materi">Ringkasan Materi</a>
+        <a href="#contoh">Contoh Kasus</a>
+        <a href="#kuis" class="nav-cta">Kuis (10 Soal)</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Ringkas -->
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="badge">TOPIK UTAMA • SAINS SEHARI-HARI</span>
+      <h1 id="judul-utama">Learnify — Platform Belajar yang Modern</h1>
+      <p id="subjudul-utama">Memahami prinsip sains di balik fenomena umum sehari-hari yang jarang diketahui alasannya.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- Ringkasan 1 Topik Utama -->
+    <section id="materi" class="card">
+      <div class="card-tag">RINGKASAN KONSEP</div>
+      <h2>Prinsip Sains di Balik Kejadian Sehari-hari</h2>
+      <p class="card-intro">Pahami 4 prinsip dasar fisika, kimia, dan biologi berikut sebelum mengerjakan 10 soal analisis di bawah:</p>
+
+      <div class="facts-grid">
+        <div class="fact-box">
+          <h3>1. Respons Saraf Otonom &amp; Termoregulasi</h3>
+          <p>Sistem saraf mengatur penyempitan pembuluh darah (<em>vasokonstriksi</em>) dan refleks tubuh secara otomatis untuk menjaga suhu otak maupun daya cengkeram kulit di lingkungan basah atau dingin.</p>
+        </div>
+        <div class="fact-box">
+          <h3>2. Konduksi Gelombang Bunyi</h3>
+          <p>Suara merambat melalui udara sekaligus medium padat seperti tulang. Benda padat menghantarkan getaran frekuensi rendah (<em>bass</em>) lebih kuat dibandingkan udara.</p>
+        </div>
+        <div class="fact-box">
+          <h3>3. Hamburan &amp; Pemantulan Cahaya</h3>
+          <p>Gelombang cahaya pendek (biru) mudah dihamburkan oleh molekul gas atmosfer, sedangkan permukaan datar membalik arah datangnya cahaya pada sumbu depan-belakang.</p>
+        </div>
+        <div class="fact-box">
+          <h3>4. Anomali Massa Jenis &amp; Senyawa Volatil</h3>
+          <p>Ikatan hidrogen membuat air mengembang saat membeku sehingga massa jenisnya lebih ringan, sementara senyawa volatil di alam mudah menguap ke udara saat terkena air atau sayatan.</p>
+        </div>
+      </div>
+
+      <!-- Contoh Penerapan Konsep -->
+      <div id="contoh" class="case-study">
+        <span class="case-label">CONTOH PENERAPAN KONSEP</span>
+        <h3>Mengapa Suara Kita Terdengar Berbeda di Rekaman Voice Note?</h3>
+        <p>Berdasarkan prinsip <strong>Konduksi Gelombang Bunyi</strong>: saat berbicara langsung, kita mendengar suara lewat udara <em>sekaligus</em> lewat getaran tulang tengkorak yang menambah resonansi rendah. Mikrofon hanya merekam gelombang suara di udara tanpa getaran tulang—suara yang lebih cempreng di rekaman itulah suara asli kita yang didengar orang lain.</p>
+      </div>
+    </section>
+
+    <!-- Kuis 10 Soal 1 Kolom -->
+    <section id="kuis" class="card">
+      <div class="quiz-header">
+        <div>
+          <div class="card-tag tag-amber">EVALUASI PEMAHAMAN</div>
+          <h2>Kuis Sains Sehari-hari</h2>
+          <p class="card-intro" style="margin-bottom:0;">Terapkan konsep di atas untuk menjawab 10 fenomena nyata berikut.</p>
+        </div>
+        <span id="progress-counter" class="mono-badge">Terjawab: 0 / 10</span>
+      </div>
+
+      <form id="quiz-form" class="quiz-list">
+        <div class="question" data-q="q1">
+          <p class="q-title"><span class="q-num">01</span> Mengapa jari tangan dan kaki mengeriput setelah terlalu lama berendam di air?</p>
+          <label class="option"><input type="radio" name="q1" value="a"> Lapisan kulit luar menyerap air seperti spons sehingga mengembang</label>
+          <label class="option"><input type="radio" name="q1" value="b"> Sistem saraf menyempitkan pembuluh darah agar jari punya daya cengkeram lebih kuat</label>
+          <label class="option"><input type="radio" name="q1" value="c"> Minyak alami kulit hilang sehingga kulit kehilangan elastisitasnya</label>
+          <div class="feedback-box hidden" id="fb-q1"></div>
+        </div>
+
+        <div class="question" data-q="q2">
+          <p class="q-title"><span class="q-num">02</span> Selain tanda mengantuk, apa fungsi fisiologis refleks menguap bagi otak?</p>
+          <label class="option"><input type="radio" name="q2" value="a"> Menurunkan suhu otak dengan menarik udara lebih sejuk agar tetap waspada</label>
+          <label class="option"><input type="radio" name="q2" value="b"> Menghentikan produksi hormon melatonin secara permanen</label>
+          <label class="option"><input type="radio" name="q2" value="c"> Mengeluarkan tekanan udara berlebih dari rongga telinga tengah</label>
+          <div class="feedback-box hidden" id="fb-q2"></div>
+        </div>
+
+        <div class="question" data-q="q3">
+          <p class="q-title"><span class="q-num">03</span> Mengapa sebagian orang tiba-tiba bersin saat menatap cahaya matahari terang?</p>
+          <label class="option"><input type="radio" name="q3" value="a"> Sinar UV langsung mengiritasi selaput lendir di dalam hidung</label>
+          <label class="option"><input type="radio" name="q3" value="b"> Rangsangan kuat pada saraf optik memicu sinyal silang ke saraf hidung (trigeminal)</label>
+          <label class="option"><input type="radio" name="q3" value="c"> Perubahan suhu udara di luar ruangan membuat bulu hidung bergetar</label>
+          <div class="feedback-box hidden" id="fb-q3"></div>
+        </div>
+
+        <div class="question" data-q="q4">
+          <p class="q-title"><span class="q-num">04</span> Apa tujuan biologis asli dari reaksi merinding (bulu kuduk berdiri) saat tubuh kedinginan?</p>
+          <label class="option"><input type="radio" name="q4" value="a"> Menutup rapat pori-pori keringat agar panas tubuh tidak menguap</label>
+          <label class="option"><input type="radio" name="q4" value="b"> Kontraksi otot kecil di pangkal rambut untuk memerangkap lapisan udara hangat</label>
+          <label class="option"><input type="radio" name="q4" value="c"> Mempercepat aliran darah dari jantung menuju permukaan kulit</label>
+          <div class="feedback-box hidden" id="fb-q4"></div>
+        </div>
+
+        <div class="question" data-q="q5">
+          <p class="q-title"><span class="q-num">05</span> Mengapa kita sering merasakan nyeri kepala sesaat (brain freeze) saat minum es terlalu cepat?</p>
+          <label class="option"><input type="radio" name="q5" value="a"> Cairan dingin membekukan pembuluh darah di sekitar otak kecil</label>
+          <label class="option"><input type="radio" name="q5" value="b"> Suhu dingin di langit-langit mulut memicu penyempitan dan pelebaran mendadak pembuluh darah yang merangsang saraf wajah</label>
+          <label class="option"><input type="radio" name="q5" value="c"> Kadar oksigen di dalam darah menurun drastis akibat suhu dingin</label>
+          <div class="feedback-box hidden" id="fb-q5"></div>
+        </div>
+
+        <div class="question" data-q="q6">
+          <p class="q-title"><span class="q-num">06</span> Mengapa langit siang hari tampak berwarna biru cerah?</p>
+          <label class="option"><input type="radio" name="q6" value="a"> Pantulan warna permukaan samudra ke lapisan awan</label>
+          <label class="option"><input type="radio" name="q6" value="b"> Gelombang cahaya biru yang pendek paling banyak dihamburkan oleh gas atmosfer (Hamburan Rayleigh)</label>
+          <label class="option"><input type="radio" name="q6" value="c"> Lapisan ozon memancarkan cahaya biru saat terkena panas matahari</label>
+          <div class="feedback-box hidden" id="fb-q6"></div>
+        </div>
+
+        <div class="question" data-q="q7">
+          <p class="q-title"><span class="q-num">07</span> Mengapa es batu selalu mengapung di permukaan segelas air?</p>
+          <label class="option"><input type="radio" name="q7" value="a"> Struktur kristal es membuat jarak antar molekul merenggang sehingga massa jenisnya lebih kecil dari air</label>
+          <label class="option"><input type="radio" name="q7" value="b"> Es batu memerangkap banyak gelembung udara saat proses pembekuan</label>
+          <label class="option"><input type="radio" name="q7" value="c"> Arus air hangat di dasar gelas mendorong es naik ke atas</label>
+          <div class="feedback-box hidden" id="fb-q7"></div>
+        </div>
+
+        <div class="question" data-q="q8">
+          <p class="q-title"><span class="q-num">08</span> Dari manakah asal aroma khas tanah saat hujan pertama mulai turun (Petrichor)?</p>
+          <label class="option"><input type="radio" name="q8" value="a"> Reaksi kimia antara air hujan murni dan gas nitrogen di udara</label>
+          <label class="option"><input type="radio" name="q8" value="b"> Senyawa geosmin dari bakteri tanah dan minyak tumbuhan yang terangkat ke udara oleh percikan air</label>
+          <label class="option"><input type="radio" name="q8" value="c"> Mineral kapur dan besi di dalam tanah yang menguap karena panas bumi</label>
+          <div class="feedback-box hidden" id="fb-q8"></div>
+        </div>
+
+        <div class="question" data-q="q9">
+          <p class="q-title"><span class="q-num">09</span> Mengapa mata kita perih dan berair saat mengiris bawang merah?</p>
+          <label class="option"><input type="radio" name="q9" value="a"> Gas volatil bawang bereaksi dengan air mata membentuk asam ringan sehingga mata membilasnya</label>
+          <label class="option"><input type="radio" name="q9" value="b"> Serbuk mikroskopis dari kulit bawang terbang masuk ke kelopak mata</label>
+          <label class="option"><input type="radio" name="q9" value="c"> Aroma tajam bawang merangsang saraf penciuman untuk menekan kelenjar air mata</label>
+          <div class="feedback-box hidden" id="fb-q9"></div>
+        </div>
+
+        <div class="question" data-q="q10">
+          <p class="q-title"><span class="q-num">10</span> Sumbu arah manakah yang sebenarnya dibalik oleh cermin datar?</p>
+          <label class="option"><input type="radio" name="q10" value="a"> Sumbu kiri dan kanan saja</label>
+          <label class="option"><input type="radio" name="q10" value="b"> Sumbu atas dan bawah</label>
+          <label class="option"><input type="radio" name="q10" value="c"> Sumbu depan dan belakang (kedalaman)</label>
+          <div class="feedback-box hidden" id="fb-q10"></div>
+        </div>
+      </form>
+
+      <div class="btn-group">
+        <button type="button" id="submit-btn" class="btn-primary">Kirim Jawaban</button>
+        <button type="button" id="reset-btn" class="btn-secondary">Ulangi Kuis</button>
+      </div>
+
+      <div id="result-box" class="result hidden"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Learnify — Platform Belajar yang Modern</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
